@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "4.100.1",
+    "version": "4.101.0",
     "description": "Docker Desktop for Windows. Easy-to-install application for building and sharing containerized applications and microservices (per-user installation).",
     "homepage": "https://www.docker.com/products/docker-desktop/",
     "license": "Proprietary",
@@ -8,7 +8,7 @@
     "architecture": {
         "64bit": {
             "url": "https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe#/installer.exe",
-            "hash": "98b24fd6f56313899953ca4d2ed05645d69963b598143b75c6585fa4f7f639b2"
+            "hash": "a0b3689ecab384bd17db0d34c1ae4c9ff84e3923a309473d42e1d4c7b930a492"
         }
     },
     "installer": {
