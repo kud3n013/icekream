@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.0.9271",
+    "version": "1.0.9272",
     "description": "Discord. All-in-one voice, video, and text chat service (non-portable installation).",
     "homepage": "https://discord.com",
     "license": {
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dl.discordapp.net/distro/app/stable/win/x64/1.0.9271/DiscordSetup.exe",
-            "hash": "1aa17df33192b0fe38d6d7c20873ae568c1af624bc4e7591d1f2600c7ca620a0"
+            "url": "https://dl.discordapp.net/distro/app/stable/win/x64/1.0.9272/DiscordSetup.exe",
+            "hash": "931a78b2c43d8b772b07cb9a9e9ffd385db2d97fcbdeb7b03f46ff083682b1d5"
         }
     },
     "pre_install": "Set-Content -Path \"$dir\\discord.cmd\" -Value \"@echo off`r`nstart \"\"\"\" \"\"%LOCALAPPDATA%\\Discord\\Update.exe\"\" --processStart Discord.exe %*\"",
