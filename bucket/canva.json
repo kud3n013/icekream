@@ -1,11 +1,11 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "1.129.0",
+    "version": "1.130.0",
     "description": "Canva Desktop. Design platform for creating presentations, social media graphics, videos, and more.",
     "homepage": "https://www.canva.com",
     "license": "Proprietary",
-    "url": "https://desktop-release.canva.com/Canva%20Setup%201.129.0.exe#/dl.7z",
-    "hash": "536c29dd56670c8328cf14192103498c664e769721d8f10449978985700f6f84",
+    "url": "https://desktop-release.canva.com/Canva%20Setup%201.130.0.exe#/dl.7z",
+    "hash": "bc0bed84d3bbdae1c225c2a7254660939b7e79bef893be53d914081f7a732822",
     "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force",
     "shortcuts": [
