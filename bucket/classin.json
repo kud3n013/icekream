@@ -1,13 +1,13 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "6.0.11.2381",
+    "version": "6.0.11.3101",
     "description": "Interactive online classroom and learning platform",
     "homepage": "https://www.classin.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://download.eeo.cn/client/classin_win_install_6.0.11.2381_x64.exe#/dl.7z",
-            "hash": "6e9d369582f3efe13dc7fcd6bcbe23605a24872c2359c65a14c36900350013a4"
+            "url": "https://download.eeo.cn/client/classin_win_install_6.0.11.3101_x64.exe#/dl.7z",
+            "hash": "bd34af598c362f6af204f81311205ac270360bd1076f637716cc3528410cebda"
         }
     },
     "pre_install": "Expand-7zipArchive \"$dir\\`$_1_\\app.dat\" \"$dir\"",
